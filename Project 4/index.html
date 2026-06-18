@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InternConnect - Internship Application Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <!--Name:Pranav Tiwari Roll No.:2502901520278 Date:18/06/2026-->
+    <header>
+        <h1>InternConnect</h1>
+        <p>Internship Application Portal</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html">Internships</a>
+        <a href="index.html">Apply</a>
+        <a href="index.html">Contact</a>
+    </nav>
+
+    <main>
+
+        <section class="about">
+            <h2>About the Internship Program</h2>
+            <p>
+                InternConnect helps students gain practical industry experience through
+                internship opportunities in various domains such as Web Development,
+                UI Design and Data Analytics.
+            </p>
+        </section>
+
+        <section class="form-section">
+            <h2>Application Form</h2>
+
+            <form method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        pattern="[0-9]{10}"
+                        placeholder="10 Digit Number"
+                        required>
+
+                    <label for="date">Available From</label>
+                    <input type="date" id="date" name="date">
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Internship Details</legend>
+
+                    <label>Preferred Role</label>
+
+                    <div class="radio-group">
+                        <input type="radio" id="web" name="role" value="Web Developer">
+                        <label for="web">Web Developer</label><br>
+
+                        <input type="radio" id="ui" name="role" value="UI Designer">
+                        <label for="ui">UI Designer</label><br>
+
+                        <input type="radio" id="data" name="role" value="Data Analyst">
+                        <label for="data">Data Analyst</label>
+                    </div>
+
+                    <label for="skill">Skill Level</label>
+                    <input type="range" id="skill" min="1" max="10">
+
+                    <label for="city">Preferred City</label>
+                    <input list="cities" id="city" name="city">
+
+                    <datalist id="cities">
+                        <option value="Delhi">
+                        <option value="Mumbai">
+                        <option value="Bangalore">
+                        <option value="Hyderabad">
+                        <option value="Pune">
+                    </datalist>
+
+                    <label for="reason">
+                        Why do you want this internship?
+                    </label>
+
+                    <textarea
+                        id="reason"
+                        name="reason"
+                        rows="5"
+                        placeholder="Write your answer here..."></textarea>
+
+                </fieldset>
+
+                <button type="submit">Submit Application</button>
+
+            </form>
+        </section>
+
+        <section class="benefits">
+            <h2>Why Join Us?</h2>
+
+            <div class="card">
+                <h3>Industry Exposure</h3>
+                <p>Work on practical projects and gain real-world experience.</p>
+            </div>
+
+            <div class="card">
+                <h3>Mentorship</h3>
+                <p>Learn from experienced professionals and mentors.</p>
+            </div>
+
+            <div class="card">
+                <h3>Certificate</h3>
+                <p>Receive a completion certificate after successful internship.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 InternConnect. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

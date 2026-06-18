@@ -1,0 +1,120 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background-color:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background-color:#1f3c88;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    margin:0;
+}
+
+header p{
+    margin-top:8px;
+}
+
+nav{
+    background-color:#16306d;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:16px;
+}
+
+main{
+    width:85%;
+    margin:20px auto;
+}
+
+.about,
+.form-section,
+.benefits{
+    background-color:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:6px;
+}
+
+h2{
+    color:#1f3c88;
+}
+
+fieldset{
+    margin-bottom:20px;
+    border:1px solid #cccccc;
+    padding:15px;
+}
+
+legend{
+    color:#1f3c88;
+    font-size:20px;
+    font-weight:bold;
+}
+
+label{
+    display:block;
+    margin-top:10px;
+    margin-bottom:5px;
+    color:#444;
+    font-size:15px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:8px;
+    font-size:15px;
+    box-sizing:border-box;
+}
+
+#name{
+    background-color:#fffde7;
+}
+
+.radio-group input{
+    width:auto;
+}
+
+.radio-group label{
+    display:inline;
+    margin-right:20px;
+}
+
+button{
+    background-color:#1f3c88;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background-color:#16306d;
+}
+
+.card{
+    background-color:#eef3ff;
+    padding:15px;
+    margin-top:10px;
+    border-left:4px solid #1f3c88;
+}
+
+footer{
+    background-color:#1f3c88;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
